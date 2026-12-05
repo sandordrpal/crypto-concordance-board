@@ -1,0 +1,7 @@
+/home/runner/work/crypto-concordance-board/crypto-concordance-board/research/xsec.py:77: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  sundays = C.index[C.index.dayofweek == 6]
+68 coins · 425 weekly formations · 18177 coin-weeks · 22 characteristics
+momentum_4w  IC -0.0267 (t -2.19) top Sharpe 0.65 EW Sharpe 0.63 excess t 0.23
+ridge        IC +0.0761 (t 4.94) top Sharpe 0.59 EW Sharpe 0.63 excess t -0.87
+xgboost      IC +0.0857 (t 7.04) top Sharpe 0.68 EW Sharpe 0.63 excess t -0.06
+mlp          IC +0.0795 (t 7.20) top Sharpe 0.60 EW Sharpe 0.63 excess t -0.56

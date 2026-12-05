@@ -1,0 +1,50 @@
+panel 2014-09-17..2026-12-04 · 197 features from 44 series · base btc
+[r1] rows train=1766 val=365 train+val=2131 test=1068 features=189
+[r1] zero         val R2oos=+0.0000 test R2oos=+0.0000 hit=nan gap=+0.0000 dm_p=nan
+[r1] mean         val R2oos=+0.0023 test R2oos=-0.0006 hit=0.499 gap=+0.0009 dm_p=0.7016777525392739
+[r1] ridge        val R2oos=-0.0025 test R2oos=+0.0001 hit=0.503 gap=+0.0048 dm_p=0.9740467518055365
+[r1] poly2        val R2oos=+0.0069 test R2oos=-0.0021 hit=0.492 gap=+0.0499 dm_p=0.7408235928454387
+[r1] xgboost      val R2oos=+0.0037 test R2oos=-0.0003 hit=0.488 gap=+0.0203 dm_p=0.8815463327881874
+[r1] ridge_fixed  val R2oos=-0.7698 test R2oos=-1.2400 hit=0.535 gap=+1.3914 dm_p=0.0
+[r1] poly2_fixed  val R2oos=-0.8057 test R2oos=-0.3338 hit=0.489 gap=+0.5124 dm_p=1.5289812083096876e-08
+[r1] xgb_fixed    val R2oos=-0.1702 test R2oos=-0.0359 hit=0.509 gap=+0.4574 dm_p=0.0634987574490149
+[r1] gru          val R2oos=-0.0146 test R2oos=-0.0297 hit=0.505 gap=+0.0658 seeds=['-0.038', '-0.029', '-0.028', '-0.038', '-0.035']
+[r1] gru_fixed    val R2oos=-0.6597 test R2oos=-0.5101 hit=0.522 gap=+0.8643 seeds=['-0.547', '-0.479', '-0.697', '-0.888', '-0.727']
+[r7] rows train=1760 val=365 train+val=2125 test=1062 features=189
+[r7] zero         val R2oos=+0.0000 test R2oos=+0.0000 hit=nan gap=+0.0000 dm_p=nan
+[r7] mean         val R2oos=+0.0124 test R2oos=-0.0013 hit=0.506 gap=+0.0035 dm_p=0.8894714714614238
+[r7] ridge        val R2oos=-0.0103 test R2oos=-0.0005 hit=0.504 gap=+0.0242 dm_p=0.9650377330020625
+[r7] poly2        val R2oos=+0.0123 test R2oos=-0.0016 hit=0.506 gap=+0.0066 dm_p=0.8695964626146655
+[r7] xgboost      val R2oos=+0.0157 test R2oos=+0.0011 hit=0.506 gap=+0.0077 dm_p=0.9104388309057159
+[r7] ridge_fixed  val R2oos=-1.2063 test R2oos=-4.7187 hit=0.520 gap=+5.2306 dm_p=0.0
+[r7] poly2_fixed  val R2oos=-0.5313 test R2oos=-0.9943 hit=0.428 gap=+1.4240 dm_p=1.339817146117639e-12
+[r7] xgb_fixed    val R2oos=-1.1391 test R2oos=-0.1994 hit=0.515 gap=+0.9648 dm_p=0.00014466738419804948
+[r7] gru          val R2oos=+0.0218 test R2oos=-0.2534 hit=0.490 gap=+0.4873 seeds=['-0.266', '-0.261', '-0.250', '-0.288', '-0.271']
+[r7] gru_fixed    val R2oos=-2.6755 test R2oos=-1.4925 hit=0.460 gap=+2.4045 seeds=['-1.786', '-1.725', '-2.403', '-2.186', '-2.962']
+[r30] rows train=1737 val=365 train+val=2102 test=1039 features=189
+[r30] zero         val R2oos=+0.0000 test R2oos=+0.0000 hit=nan gap=+0.0000 dm_p=nan
+[r30] mean         val R2oos=+0.0666 test R2oos=+0.0008 hit=0.541 gap=+0.0104 dm_p=0.9856898298836452
+[r30] ridge        val R2oos=-0.0262 test R2oos=-0.0032 hit=0.541 gap=+0.0755 dm_p=0.9496081923310467
+[r30] poly2        val R2oos=+0.0661 test R2oos=+0.0008 hit=0.541 gap=+0.0149 dm_p=0.9848621978195622
+[r30] xgboost      val R2oos=+0.1014 test R2oos=-0.0020 hit=0.541 gap=+0.1818 dm_p=0.9652871172733852
+[r30] ridge_fixed  val R2oos=-13.9777 test R2oos=-4.6293 hit=0.504 gap=+5.4440 dm_p=5.477973705758643e-07
+[r30] poly2_fixed  val R2oos=-1.4804 test R2oos=-0.6667 hit=0.429 gap=+1.2993 dm_p=8.19116168226941e-08
+[r30] xgb_fixed    val R2oos=-0.8105 test R2oos=-0.2454 hit=0.584 gap=+1.1869 dm_p=0.11363188705527305
+[r30] gru          val R2oos=+0.0979 test R2oos=-0.5781 hit=0.620 gap=+1.3554 seeds=['-0.756', '-0.701', '-0.887', '-0.751', '-0.680']
+[r30] gru_fixed    val R2oos=-0.9487 test R2oos=-0.9294 hit=0.596 gap=+1.9028 seeds=['-1.164', '-1.411', '-1.430', '-1.039', '-1.344']
+[m30] rows train=1737 val=365 train+val=2102 test=1039 features=189
+[m30] zero         val R2oos=+0.0000 test R2oos=+0.0000 hit=nan gap=+0.0000 dm_p=nan
+[m30] mean         val R2oos=+0.0810 test R2oos=+0.0039 hit=0.527 gap=+0.0096 dm_p=0.9332242798783672
+[m30] ridge        val R2oos=+0.0212 test R2oos=-0.0001 hit=0.527 gap=+0.0645 dm_p=0.9979656857094588
+[m30] poly2        val R2oos=+0.0803 test R2oos=+0.0041 hit=0.527 gap=+0.0108 dm_p=0.9289458662635968
+[m30] xgboost      val R2oos=+0.0842 test R2oos=+0.0081 hit=0.527 gap=+0.0570 dm_p=0.8623910627225
+[m30] ridge_fixed  val R2oos=-8.0017 test R2oos=-3.2207 hit=0.546 gap=+4.0286 dm_p=1.0938424399586921e-06
+[m30] poly2_fixed  val R2oos=-0.6755 test R2oos=-0.8963 hit=0.423 gap=+1.4998 dm_p=9.526301676388016e-07
+[m30] xgb_fixed    val R2oos=-1.3467 test R2oos=-0.4527 hit=0.567 gap=+1.3872 dm_p=0.03591791306840819
+[m30] gru          val R2oos=+0.1295 test R2oos=-0.6840 hit=0.533 gap=+1.3948 seeds=['-0.868', '-0.703', '-0.952', '-0.962', '-0.682']
+[m30] gru_fixed    val R2oos=-2.1313 test R2oos=-1.4912 hit=0.541 gap=+2.4788 seeds=['-1.710', '-1.996', '-1.631', '-2.036', '-1.608']
+[r1] walk-forward 25 folds: zero +0.0000, mean -0.0012, ridge -0.0058, poly2 -0.0068, xgboost -0.0054
+[r7] walk-forward 25 folds: zero +0.0000, mean -0.0075, ridge -0.0229, poly2 -0.0285, xgboost -0.0824
+[r30] walk-forward 25 folds: zero +0.0000, mean -0.0259, ridge -0.1524, poly2 -0.1393, xgboost -0.2356
+[m30] walk-forward 25 folds: zero +0.0000, mean -0.0153, ridge -0.0685, poly2 -0.0888, xgboost -0.2386
+done in 1080s

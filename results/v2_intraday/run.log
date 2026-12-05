@@ -1,0 +1,18 @@
+version 2 inputs: 75 of 75 sources ok
+intraday: 35 / 40 / 63 inputs in F0 / F1 / F2
+[y4] F0-ridge     R2oos +0.00007 hit 0.5063 DM p 0.7471
+[y4] F0-xgboost   R2oos -0.00128 hit 0.4967 DM p 0.3057
+[y4] F1-ridge     R2oos +0.00011 hit 0.5021 DM p 0.7757
+[y4] F1-xgboost   R2oos -0.00033 hit 0.4977 DM p 0.8288
+[y4] F2-ridge     R2oos +0.00190 hit 0.5101 DM p 0.0021
+[y4] F2-xgboost   R2oos -0.00028 hit 0.4979 DM p 0.8098
+[intraday] F1 vs F0 (ridge)             DM 0.18 p 0.8552 Holm 1.0000
+[intraday] F2 vs F0 (ridge)             DM 3.23 p 0.0012 Holm 0.0098
+[intraday] F2 vs F1 (ridge)             DM 3.35 p 0.0008 Holm 0.0074
+[intraday] F1 vs F0 (xgboost)           DM 1.38 p 0.1670 Holm 0.9127
+[intraday] F2 vs F0 (xgboost)           DM 1.43 p 0.1521 Holm 0.9127
+[intraday] F2 vs F1 (xgboost)           DM 0.05 p 0.9580 Holm 1.0000
+[intraday] xgboost vs ridge (F0)        DM -1.10 p 0.2727 Holm 1.0000
+[intraday] xgboost vs ridge (F1)        DM -0.29 p 0.7730 Holm 1.0000
+[intraday] xgboost vs ridge (F2)        DM -1.93 p 0.0537 Holm 0.3761
+runtime 0.6 min
