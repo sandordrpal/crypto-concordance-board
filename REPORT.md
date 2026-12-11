@@ -1,19 +1,19 @@
 # Live calibration of the board's typical-move ranges
 
-Updated 2026-12-11 21:02 UTC. Rules and pass bands are fixed in [LIVE_TEST.md](https://github.com/sandordrpal/crypto-concordance-board/blob/main/research/LIVE_TEST.md) (R1-R4). Primary analysis: on-time forecasts from 2026-10-19; earlier rows are a run-in.
+Updated 2026-12-11 22:03 UTC. Rules and pass bands are fixed in [LIVE_TEST.md](https://github.com/sandordrpal/crypto-concordance-board/blob/main/research/LIVE_TEST.md) (R1-R4). Primary analysis: on-time forecasts from 2026-10-19; earlier rows are a run-in.
 
 Coverage is the share of real moves that stayed inside the range. Confidence intervals (90%) are clustered by issue hour, because coins move together. PASS when the whole interval lies inside the band.
 
 | Sample | Test | Horizon | Claimed | Forecasts | Issue hours | Coverage | 90% CI | Pass band | Verdict |
 |---|---|---|---|---|---|---|---|---|---|
-| Primary (on time, from day 0) | R1 | next 1 h | 68% | 65050 | 1291 | 66.5% | 64.5–68.6% | 63–73% | PASS |
-| Primary (on time, from day 0) | R2 | next 1 h | 95% | 65050 | 1291 | 94.3% | 93.3–95.4% | 92–98% | PASS |
-| Primary (on time, from day 0) | R3 | next 24 h | 68% | 63900 | 1268 | 67.2% | 62.0–72.4% | 63–73% | inconclusive |
-| Primary (on time, from day 0) | R4 | next 24 h | 95% | 63900 | 1268 | 92.6% | 89.4–95.8% | 92–98% | inconclusive |
-| All rows from day 0, including back-filled | R1 | next 1 h | 68% | 67900 | 1293 | 66.5% | 64.5–68.5% | 63–73% | PASS |
-| All rows from day 0, including back-filled | R2 | next 1 h | 95% | 67900 | 1293 | 94.3% | 93.3–95.4% | 92–98% | PASS |
-| All rows from day 0, including back-filled | R3 | next 24 h | 68% | 66700 | 1270 | 67.2% | 62.0–72.4% | 63–73% | inconclusive |
-| All rows from day 0, including back-filled | R4 | next 24 h | 95% | 66700 | 1270 | 92.6% | 89.4–95.8% | 92–98% | inconclusive |
+| Primary (on time, from day 0) | R1 | next 1 h | 68% | 65100 | 1292 | 66.6% | 64.5–68.6% | 63–73% | PASS |
+| Primary (on time, from day 0) | R2 | next 1 h | 95% | 65100 | 1292 | 94.3% | 93.3–95.4% | 92–98% | PASS |
+| Primary (on time, from day 0) | R3 | next 24 h | 68% | 63950 | 1269 | 67.2% | 62.0–72.4% | 63–73% | inconclusive |
+| Primary (on time, from day 0) | R4 | next 24 h | 95% | 63950 | 1269 | 92.6% | 89.4–95.8% | 92–98% | inconclusive |
+| All rows from day 0, including back-filled | R1 | next 1 h | 68% | 67950 | 1294 | 66.6% | 64.5–68.6% | 63–73% | PASS |
+| All rows from day 0, including back-filled | R2 | next 1 h | 95% | 67950 | 1294 | 94.3% | 93.3–95.4% | 92–98% | PASS |
+| All rows from day 0, including back-filled | R3 | next 24 h | 68% | 66750 | 1271 | 67.2% | 62.0–72.4% | 63–73% | inconclusive |
+| All rows from day 0, including back-filled | R4 | next 24 h | 95% | 66750 | 1271 | 92.6% | 89.4–95.8% | 92–98% | inconclusive |
 | Run-in (before day 0) | R1 | next 1 h | 68% | 14250 | 281 | 71.0% | 67.6–74.5% | 63–73% | inconclusive |
 | Run-in (before day 0) | R2 | next 1 h | 95% | 14250 | 281 | 95.2% | 93.6–96.8% | 92–98% | PASS |
 | Run-in (before day 0) | R3 | next 24 h | 68% | 14250 | 281 | 72.1% | – | 63–73% | too few data yet |
@@ -23,15 +23,15 @@ Coins furthest from the 68% claim on the 24-hour range (primary sample):
 
 | Coin | Coverage | Forecasts |
 |---|---|---|
-| BTC | 55% | 1278 |
-| TRX | 58% | 1278 |
-| BNB | 59% | 1278 |
-| SOL | 60% | 1278 |
-| ETH | 61% | 1278 |
-| SUI | 71% | 1278 |
-| FIL | 73% | 1278 |
-| OP | 73% | 1278 |
-| TIA | 74% | 1278 |
-| WLD | 75% | 1278 |
+| BTC | 55% | 1279 |
+| TRX | 58% | 1279 |
+| BNB | 59% | 1279 |
+| SOL | 60% | 1279 |
+| ETH | 61% | 1279 |
+| SUI | 71% | 1279 |
+| FIL | 73% | 1279 |
+| OP | 73% | 1279 |
+| TIA | 74% | 1279 |
+| WLD | 75% | 1279 |
 
 Information only, not investment advice.
