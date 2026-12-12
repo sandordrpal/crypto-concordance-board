@@ -1,0 +1,580 @@
+{
+ "track": "volatility",
+ "primary": "next-day QLIKE relative to HAR (lower is better)",
+ "cells": {
+  "F0-ridge": {
+   "primary": 0.875078188066781,
+   "passes_primary": true,
+   "A2": false,
+   "A3": false
+  },
+  "F0-xgboost": {
+   "primary": 0.8346379085388013,
+   "passes_primary": true,
+   "A2": false,
+   "A3": false
+  },
+  "F1-ridge": {
+   "primary": 0.8712235629569739,
+   "passes_primary": true,
+   "A2": false,
+   "A3": false
+  },
+  "F1-xgboost": {
+   "primary": 0.8283456497837659,
+   "passes_primary": true,
+   "A2": false,
+   "A3": false
+  },
+  "F2-ridge": {
+   "primary": 0.9071653495138502,
+   "passes_primary": true,
+   "A2": false,
+   "A3": false
+  },
+  "F2-xgboost": {
+   "primary": 0.8414214062309516,
+   "passes_primary": true,
+   "A2": false,
+   "A3": false
+  }
+ },
+ "detail": {
+  "v1": {
+   "cells": {
+    "F0-ridge": {
+     "qlike": 0.39177408962832133,
+     "qlike_vs_har": 0.875078188066781,
+     "dm_vs_har": 5.3443298980398195,
+     "p_vs_har": 9.075215334775066e-08,
+     "passes": true,
+     "n": 1440,
+     "yearly_ratio": {
+      "2023": 0.9009637084202471,
+      "2024": 0.8450876091223728,
+      "2025": 0.873604631874846,
+      "2026": 0.8643000387867681
+     }
+    },
+    "F0-xgboost": {
+     "qlike": 0.3736689032433306,
+     "qlike_vs_har": 0.8346379085388013,
+     "dm_vs_har": 4.2060090207870555,
+     "p_vs_har": 2.599198625796717e-05,
+     "passes": true,
+     "n": 1440,
+     "yearly_ratio": {
+      "2023": 0.8565382287120232,
+      "2024": 0.7923208535704346,
+      "2025": 0.8679959271255692,
+      "2026": 0.8091299732903487
+     }
+    },
+    "F1-ridge": {
+     "qlike": 0.39004836698565176,
+     "qlike_vs_har": 0.8712235629569739,
+     "dm_vs_har": 4.584829383397086,
+     "p_vs_har": 4.5435729854048645e-06,
+     "passes": true,
+     "n": 1440,
+     "yearly_ratio": {
+      "2023": 0.9065484335371706,
+      "2024": 0.8490286795344433,
+      "2025": 0.8614688137194438,
+      "2026": 0.8453313347897522
+     }
+    },
+    "F1-xgboost": {
+     "qlike": 0.3708518476029588,
+     "qlike_vs_har": 0.8283456497837659,
+     "dm_vs_har": 4.147328451844717,
+     "p_vs_har": 3.363773343179055e-05,
+     "passes": true,
+     "n": 1440,
+     "yearly_ratio": {
+      "2023": 0.8627182330020313,
+      "2024": 0.8106213887976157,
+      "2025": 0.8302155746828686,
+      "2026": 0.7883912483594243
+     }
+    },
+    "F2-ridge": {
+     "qlike": 0.4061395699203786,
+     "qlike_vs_har": 0.9071653495138502,
+     "dm_vs_har": 2.905698654438351,
+     "p_vs_har": 0.003664341626249623,
+     "passes": true,
+     "n": 1440,
+     "yearly_ratio": {
+      "2023": 0.9330227017328263,
+      "2024": 0.8901184184434048,
+      "2025": 0.933400404880453,
+      "2026": 0.8569570511592306
+     }
+    },
+    "F2-xgboost": {
+     "qlike": 0.3767058874455185,
+     "qlike_vs_har": 0.8414214062309516,
+     "dm_vs_har": 3.8911520327191105,
+     "p_vs_har": 9.976939188027778e-05,
+     "passes": true,
+     "n": 1440,
+     "yearly_ratio": {
+      "2023": 0.9084550145135423,
+      "2024": 0.8234952385985586,
+      "2025": 0.8423863459697806,
+      "2026": 0.7495368661756843
+     }
+    }
+   },
+   "har_qlike": 0.44770181107339335,
+   "days": 1440,
+   "window": [
+    "2023-01-01",
+    "2026-12-10"
+   ]
+  },
+  "v7": {
+   "cells": {
+    "F0-ridge": {
+     "qlike": 0.17925144559273215,
+     "qlike_vs_har": 0.9384237326911886,
+     "dm_vs_har": 1.138085771840424,
+     "p_vs_har": 0.2550846687034889,
+     "passes": false,
+     "n": 1434,
+     "yearly_ratio": {
+      "2023": 0.7384700131183132,
+      "2024": 1.0600571618946768,
+      "2025": 0.93410803945234,
+      "2026": 1.10680163678336
+     }
+    },
+    "F0-xgboost": {
+     "qlike": 0.19065825527110877,
+     "qlike_vs_har": 0.9981410804709167,
+     "dm_vs_har": 0.027264029636412987,
+     "p_vs_har": 0.9782491463884697,
+     "passes": false,
+     "n": 1434,
+     "yearly_ratio": {
+      "2023": 0.7847086434127174,
+      "2024": 1.1983576634317787,
+      "2025": 1.1078373736904166,
+      "2026": 1.0332729343082936
+     }
+    },
+    "F1-ridge": {
+     "qlike": 0.18170244348057243,
+     "qlike_vs_har": 0.9512552865964843,
+     "dm_vs_har": 0.9675347439778073,
+     "p_vs_har": 0.33327678123187177,
+     "passes": false,
+     "n": 1434,
+     "yearly_ratio": {
+      "2023": 0.7882416797846307,
+      "2024": 1.054366547276718,
+      "2025": 0.9312330447986181,
+      "2026": 1.09936041378341
+     }
+    },
+    "F1-xgboost": {
+     "qlike": 0.19254167334539513,
+     "qlike_vs_har": 1.008001219749824,
+     "dm_vs_har": -0.11575168174902593,
+     "p_vs_har": 0.9078493453874803,
+     "passes": false,
+     "n": 1434,
+     "yearly_ratio": {
+      "2023": 0.7986483892704175,
+      "2024": 1.1443398857267986,
+      "2025": 1.1371526547303887,
+      "2026": 1.0673855132500325
+     }
+    },
+    "F2-ridge": {
+     "qlike": 0.1872935633385946,
+     "qlike_vs_har": 0.9805261220407353,
+     "dm_vs_har": 0.42160600416858385,
+     "p_vs_har": 0.6733126230453959,
+     "passes": false,
+     "n": 1434,
+     "yearly_ratio": {
+      "2023": 0.829982953480115,
+      "2024": 1.1234894512313565,
+      "2025": 1.0348846815216532,
+      "2026": 1.0230939435220752
+     }
+    },
+    "F2-xgboost": {
+     "qlike": 0.18758303396547388,
+     "qlike_vs_har": 0.9820415692678539,
+     "dm_vs_har": 0.25888240301077753,
+     "p_vs_har": 0.7957259758226438,
+     "passes": false,
+     "n": 1434,
+     "yearly_ratio": {
+      "2023": 0.7806169644180957,
+      "2024": 1.1690300709277153,
+      "2025": 1.128658236161483,
+      "2026": 0.980968455801957
+     }
+    }
+   },
+   "har_qlike": 0.19101333368741563,
+   "days": 1434,
+   "window": [
+    "2023-01-01",
+    "2026-12-04"
+   ]
+  }
+ },
+ "vol_target": {
+  "buy_and_hold": {
+   "ann_return": 0.3012743093041468,
+   "ann_vol": 0.47348172550572976,
+   "sharpe": 0.7922603005477429,
+   "max_drawdown": -0.6544263232988285,
+   "total_return": 1.826237380955976,
+   "periods": 1440
+  },
+  "har": {
+   "ann_return": 0.22724278654651342,
+   "ann_vol": 0.4230451854121671,
+   "sharpe": 0.6948392351710778,
+   "max_drawdown": -0.6144184674964079,
+   "total_return": 1.2431021359983059,
+   "periods": 1440,
+   "avg_weight": 0.9411623654814653,
+   "yearly": {
+    "2023": 1.195073053884895,
+    "2024": 0.9430800935965467,
+    "2025": -0.09501419023313751,
+    "2026": -0.41887762374384285
+   },
+   "passes_A3": false
+  },
+  "F0-ridge": {
+   "ann_return": 0.26680829194529765,
+   "ann_vol": 0.42628770044447006,
+   "sharpe": 0.7671567893421528,
+   "max_drawdown": -0.6050837423181432,
+   "total_return": 1.5422344245218382,
+   "periods": 1440,
+   "avg_weight": 0.9536556334677123,
+   "yearly": {
+    "2023": 1.3381210801171823,
+    "2024": 0.9911475530726821,
+    "2025": -0.08516552641049291,
+    "2026": -0.4030985530529576
+   },
+   "passes_A3": false
+  },
+  "F0-xgboost": {
+   "ann_return": 0.24983111605600872,
+   "ann_vol": 0.4212446189479667,
+   "sharpe": 0.7392515771486725,
+   "max_drawdown": -0.5930774844262761,
+   "total_return": 1.4104515614546407,
+   "periods": 1440,
+   "avg_weight": 0.9450215091423205,
+   "yearly": {
+    "2023": 1.2767316372830577,
+    "2024": 0.9207930328657152,
+    "2025": -0.08851447019593117,
+    "2026": -0.3952773772293816
+   },
+   "passes_A3": false
+  },
+  "F1-ridge": {
+   "ann_return": 0.2720393537494006,
+   "ann_vol": 0.42113715567695437,
+   "sharpe": 0.7810516527058425,
+   "max_drawdown": -0.5902742493097348,
+   "total_return": 1.5839025627095493,
+   "periods": 1440,
+   "avg_weight": 0.9481253080658743,
+   "yearly": {
+    "2023": 1.2988180909661438,
+    "2024": 1.0004170312202958,
+    "2025": -0.09397340243746855,
+    "2026": -0.3798310253275434
+   },
+   "passes_A3": false
+  },
+  "F1-xgboost": {
+   "ann_return": 0.2374217504911329,
+   "ann_vol": 0.4164513971689809,
+   "sharpe": 0.7189836775216084,
+   "max_drawdown": -0.5920057564059926,
+   "total_return": 1.3174027411593787,
+   "periods": 1440,
+   "avg_weight": 0.940305603558251,
+   "yearly": {
+    "2023": 1.2448764898540232,
+    "2024": 0.8886243318910325,
+    "2025": -0.09553952408196575,
+    "2026": -0.3956703662338308
+   },
+   "passes_A3": false
+  },
+  "F2-ridge": {
+   "ann_return": 0.26223487316343386,
+   "ann_vol": 0.4220492374663017,
+   "sharpe": 0.7619412834016582,
+   "max_drawdown": -0.5945851693331081,
+   "total_return": 1.506217577319092,
+   "periods": 1440,
+   "avg_weight": 0.9478107308231638,
+   "yearly": {
+    "2023": 1.3139319678736436,
+    "2024": 0.9894113752541618,
+    "2025": -0.11000193660079272,
+    "2026": -0.3882773982200921
+   },
+   "passes_A3": false
+  },
+  "F2-xgboost": {
+   "ann_return": 0.2512310367630124,
+   "ann_vol": 0.4201984017038829,
+   "sharpe": 0.7426103395096497,
+   "max_drawdown": -0.5890760900618703,
+   "total_return": 1.4211208734496363,
+   "periods": 1440,
+   "avg_weight": 0.9447967656613678,
+   "yearly": {
+    "2023": 1.2851919324832486,
+    "2024": 0.926705040054774,
+    "2025": -0.09240421740610771,
+    "2026": -0.39412073878980625
+   },
+   "passes_A3": false
+  }
+ },
+ "tests": [
+  {
+   "test": "F1 vs F0 (ridge)",
+   "base": "F0-ridge",
+   "challenger": "F1-ridge",
+   "dm_stat": 0.3388213220302551,
+   "p": 0.7347443377205125,
+   "mean_base": 0.39177408962832133,
+   "mean_challenger": 0.39004836698565176,
+   "p_holm": 1.0,
+   "significant": false,
+   "better": "challenger"
+  },
+  {
+   "test": "F2 vs F0 (ridge)",
+   "base": "F0-ridge",
+   "challenger": "F2-ridge",
+   "dm_stat": -2.013110610961622,
+   "p": 0.04410299418881003,
+   "mean_base": 0.39177408962832133,
+   "mean_challenger": 0.4061395699203786,
+   "p_holm": 0.3087209593216702,
+   "significant": false,
+   "better": "base"
+  },
+  {
+   "test": "F2 vs F1 (ridge)",
+   "base": "F1-ridge",
+   "challenger": "F2-ridge",
+   "dm_stat": -3.5824225608162767,
+   "p": 0.0003404225482543932,
+   "mean_base": 0.39004836698565176,
+   "mean_challenger": 0.4061395699203786,
+   "p_holm": 0.003063802934289539,
+   "significant": true,
+   "better": "base"
+  },
+  {
+   "test": "F1 vs F0 (xgboost)",
+   "base": "F0-xgboost",
+   "challenger": "F1-xgboost",
+   "dm_stat": 0.591585998226672,
+   "p": 0.5541278522006743,
+   "mean_base": 0.3736689032433306,
+   "mean_challenger": 0.3708518476029588,
+   "p_holm": 1.0,
+   "significant": false,
+   "better": "challenger"
+  },
+  {
+   "test": "F2 vs F0 (xgboost)",
+   "base": "F0-xgboost",
+   "challenger": "F2-xgboost",
+   "dm_stat": -0.5002171839287466,
+   "p": 0.616922159894451,
+   "mean_base": 0.3736689032433306,
+   "mean_challenger": 0.3767058874455185,
+   "p_holm": 1.0,
+   "significant": false,
+   "better": "base"
+  },
+  {
+   "test": "F2 vs F1 (xgboost)",
+   "base": "F1-xgboost",
+   "challenger": "F2-xgboost",
+   "dm_stat": -1.0937875528046326,
+   "p": 0.274048164473669,
+   "mean_base": 0.3708518476029588,
+   "mean_challenger": 0.3767058874455185,
+   "p_holm": 1.0,
+   "significant": false,
+   "better": "base"
+  },
+  {
+   "test": "xgboost vs ridge (F0)",
+   "base": "F0-ridge",
+   "challenger": "F0-xgboost",
+   "dm_stat": 1.6637752940619004,
+   "p": 0.09615734297217471,
+   "mean_base": 0.39177408962832133,
+   "mean_challenger": 0.3736689032433306,
+   "p_holm": 0.48078671486087354,
+   "significant": false,
+   "better": "challenger"
+  },
+  {
+   "test": "xgboost vs ridge (F1)",
+   "base": "F1-ridge",
+   "challenger": "F1-xgboost",
+   "dm_stat": 1.7927970918139293,
+   "p": 0.07300537469547219,
+   "mean_base": 0.39004836698565176,
+   "mean_challenger": 0.3708518476029588,
+   "p_holm": 0.43803224817283315,
+   "significant": false,
+   "better": "challenger"
+  },
+  {
+   "test": "xgboost vs ridge (F2)",
+   "base": "F2-ridge",
+   "challenger": "F2-xgboost",
+   "dm_stat": 2.5911362226081742,
+   "p": 0.009565961742858287,
+   "mean_base": 0.4061395699203786,
+   "mean_challenger": 0.3767058874455185,
+   "p_holm": 0.07652769394286629,
+   "significant": false,
+   "better": "challenger"
+  }
+ ],
+ "decision": {
+  "best_cell": "F1-xgboost",
+  "candidate": "F0-ridge",
+  "worse_than_best_holm_p": {
+   "F0-ridge": 0.29202149878188877,
+   "F0-xgboost": 0.5541278522006743,
+   "F1-ridge": 0.29202149878188877,
+   "F2-ridge": 0.007472443682632335,
+   "F2-xgboost": 0.548096328947338
+  },
+  "significantly_worse": {
+   "F0-ridge": false,
+   "F0-xgboost": false,
+   "F1-ridge": false,
+   "F2-ridge": true,
+   "F2-xgboost": false
+  },
+  "reason": "simplest cell that passes the primary outcome and is not significantly worse than the best"
+ },
+ "tiers": {
+  "F0": [
+   "lv_d",
+   "lv_w",
+   "lv_m",
+   "neg_share",
+   "jump_share",
+   "abs_ret",
+   "neg_ret",
+   "next_is_weekend",
+   "volume_z",
+   "flow_imbalance",
+   "x_vix",
+   "x_move",
+   "x_epu_us",
+   "x_emu_us",
+   "x_gpr",
+   "x_fear_greed",
+   "x_wiki_bitcoin",
+   "x_ust10y",
+   "x_dxy",
+   "x_sp500"
+  ],
+  "F1": [
+   "lv_d",
+   "lv_w",
+   "lv_m",
+   "neg_share",
+   "jump_share",
+   "abs_ret",
+   "neg_ret",
+   "next_is_weekend",
+   "volume_z",
+   "flow_imbalance",
+   "x_vix",
+   "x_move",
+   "x_epu_us",
+   "x_emu_us",
+   "x_gpr",
+   "x_fear_greed",
+   "x_wiki_bitcoin",
+   "x_ust10y",
+   "x_dxy",
+   "x_sp500",
+   "harq",
+   "x_dvol",
+   "xvol_eth",
+   "xvol_alt"
+  ],
+  "F2": [
+   "lv_d",
+   "lv_w",
+   "lv_m",
+   "neg_share",
+   "jump_share",
+   "abs_ret",
+   "neg_ret",
+   "next_is_weekend",
+   "volume_z",
+   "flow_imbalance",
+   "x_vix",
+   "x_move",
+   "x_epu_us",
+   "x_emu_us",
+   "x_gpr",
+   "x_fear_greed",
+   "x_wiki_bitcoin",
+   "x_ust10y",
+   "x_dxy",
+   "x_sp500",
+   "harq",
+   "x_dvol",
+   "xvol_eth",
+   "xvol_alt",
+   "fut_funding_d",
+   "fut_premium_d",
+   "fut_flow_d",
+   "fut_spot_volume",
+   "oi_chg_1d",
+   "oi_chg_7d",
+   "top_ls_pos",
+   "ls_acct",
+   "taker_ls_d",
+   "cb_premium_d",
+   "x_dvol_eth",
+   "vrp",
+   "fomc_next_day",
+   "fomc_next_7d",
+   "cpi_next_day",
+   "etf_flow_1d",
+   "etf_flow_5d",
+   "large_share_d",
+   "large_imb_d",
+   "xl_imb_d"
+  ]
+ },
+ "dropped_inputs": []
+}

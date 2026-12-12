@@ -1,0 +1,30 @@
+version 2 inputs: 75 of 75 sources ok
+intraday: 35 / 40 / 63 inputs in F0 / F1 / F2
+[y4] 2023: fit 43766 rows, test 8760, ridge alpha 1000000, 1s
+[y4] 2024: fit 52526 rows, test 8784, ridge alpha 1000000, 2s
+[y4] 2025: fit 61310 rows, test 8760, ridge alpha 316228, 2s
+[y4] 2026: fit 70070 rows, test 8276, ridge alpha 1000000, 2s
+[y4] 2023: fit 43766 rows, test 8760, ridge alpha 1000000, 2s
+[y4] 2024: fit 52526 rows, test 8784, ridge alpha 316228, 3s
+[y4] 2025: fit 61310 rows, test 8760, ridge alpha 100000, 3s
+[y4] 2026: fit 70070 rows, test 8276, ridge alpha 1000000, 2s
+[y4] 2023: fit 43766 rows, test 8760, ridge alpha 1000000, 2s
+[y4] 2024: fit 52526 rows, test 8784, ridge alpha 1000000, 4s
+[y4] 2025: fit 61310 rows, test 8760, ridge alpha 100000, 4s
+[y4] 2026: fit 70070 rows, test 8276, ridge alpha 100000, 3s
+[y4] F0-ridge     R2oos +0.00006 hit 0.5063 DM p 0.8061
+[y4] F0-xgboost   R2oos -0.00146 hit 0.4967 DM p 0.2469
+[y4] F1-ridge     R2oos +0.00009 hit 0.5020 DM p 0.8111
+[y4] F1-xgboost   R2oos -0.00055 hit 0.4976 DM p 0.7225
+[y4] F2-ridge     R2oos +0.00183 hit 0.5101 DM p 0.0037
+[y4] F2-xgboost   R2oos -0.00051 hit 0.4983 DM p 0.6694
+[intraday] F1 vs F0 (ridge)             DM 0.18 p 0.8566 Holm 1.0000
+[intraday] F2 vs F0 (ridge)             DM 3.09 p 0.0020 Holm 0.0160
+[intraday] F2 vs F1 (ridge)             DM 3.18 p 0.0015 Holm 0.0131
+[intraday] F1 vs F0 (xgboost)           DM 1.31 p 0.1902 Holm 1.0000
+[intraday] F2 vs F0 (xgboost)           DM 1.38 p 0.1669 Holm 1.0000
+[intraday] F2 vs F1 (xgboost)           DM 0.04 p 0.9670 Holm 1.0000
+[intraday] xgboost vs ridge (F0)        DM -1.23 p 0.2187 Holm 1.0000
+[intraday] xgboost vs ridge (F1)        DM -0.42 p 0.6758 Holm 1.0000
+[intraday] xgboost vs ridge (F2)        DM -2.06 p 0.0396 Holm 0.2772
+runtime 0.6 min

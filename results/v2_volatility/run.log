@@ -1,0 +1,24 @@
+version 2 inputs: 75 of 75 sources ok
+volatility: 20 / 24 / 44 inputs in F0 / F1 / F2
+[v1] F0-ridge     QLIKE 0.3918 = 0.875x HAR, p 0.0000
+[v1] F0-xgboost   QLIKE 0.3737 = 0.835x HAR, p 0.0000
+[v1] F1-ridge     QLIKE 0.3900 = 0.871x HAR, p 0.0000
+[v1] F1-xgboost   QLIKE 0.3709 = 0.828x HAR, p 0.0000
+[v1] F2-ridge     QLIKE 0.4061 = 0.907x HAR, p 0.0037
+[v1] F2-xgboost   QLIKE 0.3767 = 0.841x HAR, p 0.0001
+[volatility] F1 vs F0 (ridge)             DM 0.34 p 0.7347 Holm 1.0000
+[volatility] F2 vs F0 (ridge)             DM -2.01 p 0.0441 Holm 0.3087
+[volatility] F2 vs F1 (ridge)             DM -3.58 p 0.0003 Holm 0.0031
+[volatility] F1 vs F0 (xgboost)           DM 0.59 p 0.5541 Holm 1.0000
+[volatility] F2 vs F0 (xgboost)           DM -0.50 p 0.6169 Holm 1.0000
+[volatility] F2 vs F1 (xgboost)           DM -1.09 p 0.2740 Holm 1.0000
+[volatility] xgboost vs ridge (F0)        DM 1.66 p 0.0962 Holm 0.4808
+[volatility] xgboost vs ridge (F1)        DM 1.79 p 0.0730 Holm 0.4380
+[volatility] xgboost vs ridge (F2)        DM 2.59 p 0.0096 Holm 0.0765
+[v7] F0-ridge     QLIKE 0.1793 = 0.938x HAR, p 0.2551
+[v7] F0-xgboost   QLIKE 0.1907 = 0.998x HAR, p 0.9782
+[v7] F1-ridge     QLIKE 0.1817 = 0.951x HAR, p 0.3333
+[v7] F1-xgboost   QLIKE 0.1925 = 1.008x HAR, p 0.9078
+[v7] F2-ridge     QLIKE 0.1873 = 0.981x HAR, p 0.6733
+[v7] F2-xgboost   QLIKE 0.1876 = 0.982x HAR, p 0.7957
+runtime 4.6 min

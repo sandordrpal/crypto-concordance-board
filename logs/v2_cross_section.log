@@ -1,0 +1,19 @@
+version 2 inputs: 75 of 75 sources ok
+ranking: 22 / 33 / 41 characteristics in F0 / F1 / F2
+F0-ridge     IC +0.0865 (t 4.32) top Sharpe 0.32 EW Sharpe 0.37 excess t -0.72
+F0-xgboost   IC +0.0889 (t 6.08) top Sharpe 0.19 EW Sharpe 0.37 excess t -1.29
+momentum_4w  IC -0.0268 (t -1.89) top Sharpe 0.42 EW Sharpe 0.37 excess t 0.42
+F1-ridge     IC +0.0823 (t 4.15) top Sharpe 0.28 EW Sharpe 0.37 excess t -0.87
+F1-xgboost   IC +0.0842 (t 5.69) top Sharpe 0.24 EW Sharpe 0.37 excess t -1.03
+F2-ridge     IC +0.0908 (t 4.64) top Sharpe 0.22 EW Sharpe 0.37 excess t -1.05
+F2-xgboost   IC +0.0883 (t 5.78) top Sharpe 0.25 EW Sharpe 0.37 excess t -0.97
+[ranking] F1 vs F0 (ridge)             DM -0.99 p 0.3203 Holm 1.0000
+[ranking] F2 vs F0 (ridge)             DM 0.80 p 0.4250 Holm 1.0000
+[ranking] F2 vs F1 (ridge)             DM 1.62 p 0.1047 Holm 0.9421
+[ranking] F1 vs F0 (xgboost)           DM -0.85 p 0.3927 Holm 1.0000
+[ranking] F2 vs F0 (xgboost)           DM -0.09 p 0.9266 Holm 1.0000
+[ranking] F2 vs F1 (xgboost)           DM 0.76 p 0.4493 Holm 1.0000
+[ranking] xgboost vs ridge (F0)        DM 0.22 p 0.8240 Holm 1.0000
+[ranking] xgboost vs ridge (F1)        DM 0.17 p 0.8622 Holm 1.0000
+[ranking] xgboost vs ridge (F2)        DM -0.29 p 0.7681 Holm 1.0000
+runtime 0.8 min
