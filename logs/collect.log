@@ -1,0 +1,173 @@
+Traceback (most recent call last):
+  File "/home/runner/work/crypto-concordance-board/crypto-concordance-board/research/collect.py", line 47, in attempt
+    fn()
+  File "/home/runner/work/crypto-concordance-board/crypto-concordance-board/research/collect.py", line 158, in one
+    r = get("https://fred.stlouisfed.org/graph/fredgraph.csv", params={"id": sid})
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/crypto-concordance-board/crypto-concordance-board/research/collect.py", line 63, in get
+    r.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10
+Traceback (most recent call last):
+  File "/home/runner/work/crypto-concordance-board/crypto-concordance-board/research/collect.py", line 47, in attempt
+    fn()
+  File "/home/runner/work/crypto-concordance-board/crypto-concordance-board/research/collect.py", line 158, in one
+    r = get("https://fred.stlouisfed.org/graph/fredgraph.csv", params={"id": sid})
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/crypto-concordance-board/crypto-concordance-board/research/collect.py", line 63, in get
+    r.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=T5YIE
+Traceback (most recent call last):
+  File "/home/runner/work/crypto-concordance-board/crypto-concordance-board/research/collect.py", line 47, in attempt
+    fn()
+  File "/home/runner/work/crypto-concordance-board/crypto-concordance-board/research/collect.py", line 158, in one
+    r = get("https://fred.stlouisfed.org/graph/fredgraph.csv", params={"id": sid})
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/crypto-concordance-board/crypto-concordance-board/research/collect.py", line 63, in get
+    r.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS
+Traceback (most recent call last):
+  File "/home/runner/work/crypto-concordance-board/crypto-concordance-board/research/collect.py", line 47, in attempt
+    fn()
+  File "/home/runner/work/crypto-concordance-board/crypto-concordance-board/research/collect.py", line 158, in one
+    r = get("https://fred.stlouisfed.org/graph/fredgraph.csv", params={"id": sid})
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/crypto-concordance-board/crypto-concordance-board/research/collect.py", line 63, in get
+    r.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=RRPONTSYD
+Traceback (most recent call last):
+  File "/home/runner/work/crypto-concordance-board/crypto-concordance-board/research/collect.py", line 47, in attempt
+    fn()
+  File "/home/runner/work/crypto-concordance-board/crypto-concordance-board/research/collect.py", line 158, in one
+    r = get("https://fred.stlouisfed.org/graph/fredgraph.csv", params={"id": sid})
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/crypto-concordance-board/crypto-concordance-board/research/collect.py", line 63, in get
+    r.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=WALCL
+Traceback (most recent call last):
+  File "/home/runner/work/crypto-concordance-board/crypto-concordance-board/research/collect.py", line 47, in attempt
+    fn()
+  File "/home/runner/work/crypto-concordance-board/crypto-concordance-board/research/collect.py", line 158, in one
+    r = get("https://fred.stlouisfed.org/graph/fredgraph.csv", params={"id": sid})
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/crypto-concordance-board/crypto-concordance-board/research/collect.py", line 63, in get
+    r.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=WTREGEN
+Traceback (most recent call last):
+  File "/home/runner/work/crypto-concordance-board/crypto-concordance-board/research/collect.py", line 47, in attempt
+    fn()
+  File "/home/runner/work/crypto-concordance-board/crypto-concordance-board/research/collect.py", line 158, in one
+    r = get("https://fred.stlouisfed.org/graph/fredgraph.csv", params={"id": sid})
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/crypto-concordance-board/crypto-concordance-board/research/collect.py", line 63, in get
+    r.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL
+Traceback (most recent call last):
+  File "/home/runner/work/crypto-concordance-board/crypto-concordance-board/research/collect.py", line 47, in attempt
+    fn()
+  File "/home/runner/work/crypto-concordance-board/crypto-concordance-board/research/collect.py", line 158, in one
+    r = get("https://fred.stlouisfed.org/graph/fredgraph.csv", params={"id": sid})
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/crypto-concordance-board/crypto-concordance-board/research/collect.py", line 63, in get
+    r.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=USEPUINDXD
+Traceback (most recent call last):
+  File "/home/runner/work/crypto-concordance-board/crypto-concordance-board/research/collect.py", line 47, in attempt
+    fn()
+  File "/home/runner/work/crypto-concordance-board/crypto-concordance-board/research/collect.py", line 158, in one
+    r = get("https://fred.stlouisfed.org/graph/fredgraph.csv", params={"id": sid})
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/crypto-concordance-board/crypto-concordance-board/research/collect.py", line 63, in get
+    r.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=WLEMUINDXD
+Traceback (most recent call last):
+  File "/home/runner/work/crypto-concordance-board/crypto-concordance-board/research/collect.py", line 47, in attempt
+    fn()
+  File "/home/runner/work/crypto-concordance-board/crypto-concordance-board/research/collect.py", line 158, in one
+    r = get("https://fred.stlouisfed.org/graph/fredgraph.csv", params={"id": sid})
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/crypto-concordance-board/crypto-concordance-board/research/collect.py", line 63, in get
+    r.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI
+/home/runner/work/crypto-concordance-board/crypto-concordance-board/research/collect.py:179: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.
+  df = pd.read_excel(io.BytesIO(r.content))
+Traceback (most recent call last):
+  File "/home/runner/work/crypto-concordance-board/crypto-concordance-board/research/collect.py", line 47, in attempt
+    fn()
+  File "/home/runner/work/crypto-concordance-board/crypto-concordance-board/research/collect.py", line 303, in one
+    raise RuntimeError("; ".join(errs))
+RuntimeError: binance: Binance HTTP 451; bitmex: BitMEX HTTP 403
+== yahoo
+[ok]   btc (0.3s)
+[ok]   eth (0.2s)
+[ok]   sp500 (0.2s)
+[ok]   nasdaq (0.2s)
+[ok]   vix (0.1s)
+[ok]   move (0.2s)
+[ok]   dxy (0.2s)
+[ok]   gold (0.1s)
+[ok]   oil (0.2s)
+[ok]   ust10y_yahoo (0.2s)
+[ok]   mstr (0.1s)
+[ok]   coin (0.1s)
+== coinmetrics
+[ok]   cm_price (0.3s)
+[ok]   cm_mvrv (0.3s)
+[ok]   cm_active_addresses (0.4s)
+[ok]   cm_tx_count (0.4s)
+[ok]   cm_hashrate (0.4s)
+[ok]   cm_issuance (0.4s)
+[ok]   cm_exchange_inflow (0.4s)
+[ok]   cm_exchange_outflow (0.4s)
+[ok]   cm_exchange_supply (0.4s)
+== fred
+[ok]   fed_funds (25.3s)
+[ok]   ust2y (9.1s)
+[fail] ust10y: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10
+[ok]   curve_10y2y (8.1s)
+[fail] breakeven5y: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=T5YIE
+[ok]   hy_spread (9.1s)
+[fail] usd_broad: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS
+[fail] reverse_repo: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=RRPONTSYD
+[fail] fed_balance_sheet: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=WALCL
+[fail] treasury_account: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=WTREGEN
+[fail] m2: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL
+[fail] epu_us: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=USEPUINDXD
+[fail] emu_us: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=WLEMUINDXD
+[fail] fin_conditions: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI
+== fear_greed
+[ok]   fear_greed (0.4s)
+== gpr
+[ok]   gpr (0.4s)
+== wikipedia
+[ok]   wiki_bitcoin (0.8s)
+[ok]   wiki_crypto (1.0s)
+== stablecoins
+[ok]   stablecoin_supply (0.1s)
+== gdelt
+[ok]   news_tone_bitcoin (48.0s)
+[ok]   news_volume_bitcoin (98.8s)
+[ok]   news_tone_macro (270.1s)
+[ok]   news_tone_conflict (22.7s)
+== funding
+[fail] funding_rate: binance: Binance HTTP 451; bitmex: BitMEX HTTP 403
+collected 37 of 48 series

@@ -1,0 +1,549 @@
+{
+ "collected_utc": "2026-12-19T08:19:37+00:00",
+ "symbols": {
+  "SOLUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 55679,
+   "first": "2020-08-11 06:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 9.1
+  },
+  "DOGEUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 65321,
+   "first": "2019-07-05 12:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 9.8
+  },
+  "TRXUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 74614,
+   "first": "2018-06-11 11:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 10.7
+  },
+  "ADAUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 75941,
+   "first": "2018-04-17 04:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 10.9
+  },
+  "XRPUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 75529,
+   "first": "2018-05-04 08:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 11.0
+  },
+  "ETHUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 81733,
+   "first": "2017-08-17 04:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 11.0
+  },
+  "BTCUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 81733,
+   "first": "2017-08-17 04:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 11.2
+  },
+  "BNBUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 79797,
+   "first": "2017-11-06 03:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 11.4
+  },
+  "AVAXUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 54671,
+   "first": "2020-09-22 06:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 6.3
+  },
+  "LINKUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 69387,
+   "first": "2019-01-16 10:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 7.7
+  },
+  "SUIUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 31812,
+   "first": "2023-05-03 12:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 6.7
+  },
+  "BCHUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 61831,
+   "first": "2019-11-28 10:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 7.7
+  },
+  "XLMUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 74880,
+   "first": "2018-05-31 09:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 8.0
+  },
+  "HBARUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 63273,
+   "first": "2019-09-29 04:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 8.2
+  },
+  "LTCUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 78909,
+   "first": "2017-12-13 03:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 8.0
+  },
+  "SHIBUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 49158,
+   "first": "2021-05-10 11:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 7.3
+  },
+  "DOTUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 55494,
+   "first": "2020-08-18 23:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 7.4
+  },
+  "UNIUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 54794,
+   "first": "2020-09-17 03:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 6.8
+  },
+  "PEPEUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 31758,
+   "first": "2023-05-05 18:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 5.1
+  },
+  "TAOUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 23556,
+   "first": "2024-04-11 12:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 5.7
+  },
+  "AAVEUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 54122,
+   "first": "2020-10-15 03:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 6.8
+  },
+  "NEARUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 54144,
+   "first": "2020-10-14 05:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 6.8
+  },
+  "APTUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 36526,
+   "first": "2022-10-19 01:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 5.4
+  },
+  "ONDOUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 14794,
+   "first": "2025-04-11 14:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 5.0
+  },
+  "ETCUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 74609,
+   "first": "2018-06-12 02:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 6.0
+  },
+  "POLUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 19838,
+   "first": "2024-09-13 10:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 5.2
+  },
+  "ENAUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 23776,
+   "first": "2024-04-02 08:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 6.0
+  },
+  "ICPUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 49144,
+   "first": "2021-05-11 01:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 7.0
+  },
+  "ARBUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 32792,
+   "first": "2023-03-23 15:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 6.1
+  },
+  "ATOMUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 66927,
+   "first": "2019-04-29 04:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 6.4
+  },
+  "RENDERUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 21016,
+   "first": "2024-07-26 08:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 5.9
+  },
+  "ALGOUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 65645,
+   "first": "2019-06-22 00:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 6.9
+  },
+  "WLDUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 29847,
+   "first": "2023-07-24 09:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 5.9
+  },
+  "FILUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 54108,
+   "first": "2020-10-15 17:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 6.9
+  },
+  "OPUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 39879,
+   "first": "2022-06-01 08:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 6.3
+  },
+  "VETUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 73583,
+   "first": "2018-07-25 04:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 7.5
+  },
+  "INJUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 53977,
+   "first": "2020-10-21 04:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 5.9
+  },
+  "SEIUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 29316,
+   "first": "2023-08-15 12:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 5.6
+  },
+  "FETUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 68355,
+   "first": "2019-02-28 10:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 6.8
+  },
+  "TIAUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 27464,
+   "first": "2023-10-31 16:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 5.9
+  },
+  "JUPUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 25256,
+   "first": "2024-01-31 16:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 5.4
+  },
+  "BONKUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 26392,
+   "first": "2023-12-15 08:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 5.5
+  },
+  "STXUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 62649,
+   "first": "2019-10-25 04:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 6.5
+  },
+  "IMXUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 43285,
+   "first": "2022-01-10 10:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 5.4
+  },
+  "GRTUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 52594,
+   "first": "2020-12-17 20:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 6.4
+  },
+  "CRVUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 55585,
+   "first": "2020-08-15 04:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 5.8
+  },
+  "ZECUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 67863,
+   "first": "2019-03-21 04:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 4.9
+  },
+  "WIFUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 24442,
+   "first": "2024-03-05 14:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 6.3
+  },
+  "LDOUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 40428,
+   "first": "2022-05-09 11:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 6.9
+  },
+  "QNTUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 47243,
+   "first": "2021-07-29 06:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 5.9
+  },
+  "TRUMPUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 16768,
+   "first": "2025-01-19 08:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 3.8
+  },
+  "PENGUUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 17554,
+   "first": "2024-12-17 14:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 5.6
+  },
+  "FLOKIUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 31758,
+   "first": "2023-05-05 18:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 4.5
+  },
+  "TONUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 16577,
+   "first": "2024-08-08 10:00:00",
+   "last": "2026-06-30 02:00:00",
+   "seconds": 42.1
+  },
+  "PYTHUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 25212,
+   "first": "2024-02-02 12:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 5.4
+  },
+  "SANDUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 55600,
+   "first": "2020-08-14 13:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 5.3
+  },
+  "THETAUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 67383,
+   "first": "2019-04-10 04:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 6.9
+  },
+  "XTZUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 63386,
+   "first": "2019-09-24 11:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 7.1
+  },
+  "RUNEUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 55103,
+   "first": "2020-09-04 06:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 6.6
+  },
+  "GALAUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 46143,
+   "first": "2021-09-13 06:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 6.8
+  },
+  "EGLDUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 55130,
+   "first": "2020-09-03 03:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 5.5
+  },
+  "MANAUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 55795,
+   "first": "2020-08-06 10:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 6.9
+  },
+  "CAKEUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 51077,
+   "first": "2021-02-19 06:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 7.1
+  },
+  "IOTAUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 74880,
+   "first": "2018-05-31 09:00:00",
+   "last": "2026-12-18 23:00:00",
+   "seconds": 6.8
+  },
+  "EOSUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 61231,
+   "first": "2018-05-28 05:00:00",
+   "last": "2025-05-26 02:00:00",
+   "seconds": 149.5
+  },
+  "FTMUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 48988,
+   "first": "2019-06-11 04:00:00",
+   "last": "2025-01-13 02:00:00",
+   "seconds": 183.2
+  },
+  "MATICUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 47071,
+   "first": "2019-04-26 15:00:00",
+   "last": "2024-09-10 02:00:00",
+   "seconds": 187.9
+  },
+  "XMRUSDT": {
+   "status": "ok",
+   "source": "binance",
+   "rows": 43218,
+   "first": "2019-03-15 04:00:00",
+   "last": "2024-02-20 02:00:00",
+   "seconds": 279.4
+  }
+ }
+}
