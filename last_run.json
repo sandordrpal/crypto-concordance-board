@@ -1,8 +1,8 @@
 {
- "run_utc": "2026-12-24 00:03:04.707254",
+ "run_utc": "2026-12-24 00:23:52.679713",
  "errors": {},
  "issued": 50,
- "scored": 200,
+ "scored": 0,
  "coins_with_data": 50,
  "sources": [
   "https://data-api.binance.vision"
