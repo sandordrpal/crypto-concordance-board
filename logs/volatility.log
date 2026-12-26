@@ -1,0 +1,23 @@
+/home/runner/work/crypto-concordance-board/crypto-concordance-board/research/vol.py:52: Pandas4Warning: Series.dt.dayofweek is deprecated and will be removed in a future version. Use Series.dt.day_of_week instead.
+  F["next_is_weekend"] = (pd.Series(d.index + pd.Timedelta(days=1), index=d.index).dt.dayofweek >= 5).astype(float)
+daily panel 2017-08-18..2026-12-25 · 23 features (13 news/macro/sentiment)
+[v1] har done in 1s
+[v1] har_ext done in 1s
+[v1] ridge done in 25s
+[v1] xgboost done in 30s
+[v1] gru done in 441s
+[v1] har      QLIKE 0.4151 ratio vs HAR 1.000 DM p nan
+[v1] har_ext  QLIKE 0.4120 ratio vs HAR 0.993 DM p 0.4027713775479289
+[v1] ridge    QLIKE 0.3714 ratio vs HAR 0.895 DM p 2.4016788557901236e-08
+[v1] xgboost  QLIKE 0.3608 ratio vs HAR 0.869 DM p 3.5726815642345144e-05
+[v1] gru      QLIKE 0.3799 ratio vs HAR 0.915 DM p 0.006390515145023423
+[v7] har done in 1s
+[v7] har_ext done in 1s
+[v7] ridge done in 25s
+[v7] xgboost done in 18s
+[v7] gru done in 234s
+[v7] har      QLIKE 0.1981 ratio vs HAR 1.000 DM p nan
+[v7] har_ext  QLIKE 0.1964 ratio vs HAR 0.992 DM p 0.28230763715855556
+[v7] ridge    QLIKE 0.2028 ratio vs HAR 1.024 DM p 0.5927786542416957
+[v7] xgboost  QLIKE 0.2136 ratio vs HAR 1.078 DM p 0.15032462053875606
+[v7] gru      QLIKE 0.2252 ratio vs HAR 1.137 DM p 0.015091968104402165

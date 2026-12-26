@@ -1,0 +1,37 @@
+/home/runner/work/crypto-concordance-board/crypto-concordance-board/research/intraday.py:55: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+  hr, dow = idx.hour.values, idx.dayofweek.values
+/home/runner/work/crypto-concordance-board/crypto-concordance-board/research/intraday.py:77: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  n = R.notna().sum(1)
+/home/runner/work/crypto-concordance-board/crypto-concordance-board/research/intraday.py:78: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  alt = R.mean(1).where(n >= 5)
+/home/runner/work/crypto-concordance-board/crypto-concordance-board/research/intraday.py:83: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  Bq, Qq = pd.concat(bq, axis=1).sum(1), pd.concat(qq, axis=1).sum(1)
+hourly panel 2017-08-17 04:00:00..2026-12-25 23:00:00 · 35 features · order flow yes · 66 altcoins in basket
+[y1] 2021: fit 26259 rows, test 8760, ridge alpha 31623, 2s
+[y1] 2022: fit 35019 rows, test 8760, ridge alpha 1000000, 1s
+[y1] 2023: fit 43779 rows, test 8760, ridge alpha 316228, 1s
+[y1] 2024: fit 52539 rows, test 8784, ridge alpha 1000000, 2s
+[y1] 2025: fit 61323 rows, test 8760, ridge alpha 316228, 3s
+[y1] 2026: fit 70083 rows, test 8615, ridge alpha 1000000, 2s
+[y1] zero     R2oos +0.00000 hit nan DM p nan
+[y1] ridge    R2oos -0.00046 hit 0.5131 DM p 0.28984765170915994
+[y1] xgboost  R2oos -0.00106 hit 0.5000 DM p 0.5148223015461968
+[y4] 2021: fit 26246 rows, test 8760, ridge alpha 1000000, 11s
+[y4] 2022: fit 35006 rows, test 8760, ridge alpha 316228, 9s
+[y4] 2023: fit 43766 rows, test 8760, ridge alpha 1000000, 14s
+[y4] 2024: fit 52526 rows, test 8784, ridge alpha 1000000, 13s
+[y4] 2025: fit 61310 rows, test 8760, ridge alpha 316228, 16s
+[y4] 2026: fit 70070 rows, test 8612, ridge alpha 1000000, 15s
+[y4] zero     R2oos +0.00000 hit nan DM p nan
+[y4] ridge    R2oos -0.00008 hit 0.5062 DM p 0.645908752548789
+[y4] xgboost  R2oos +0.00025 hit 0.4979 DM p 0.850995684517013
+[y4] gru      R2oos -0.00109 hit 0.5069 DM p 0.45380909246781265
+[y12] 2021: fit 26230 rows, test 8760, ridge alpha 10000, 1s
+[y12] 2022: fit 34990 rows, test 8760, ridge alpha 100000, 2s
+[y12] 2023: fit 43750 rows, test 8760, ridge alpha 1000000, 1s
+[y12] 2024: fit 52510 rows, test 8784, ridge alpha 31623, 2s
+[y12] 2025: fit 61294 rows, test 8760, ridge alpha 1000000, 2s
+[y12] 2026: fit 70054 rows, test 8604, ridge alpha 1000000, 2s
+[y12] zero     R2oos +0.00000 hit nan DM p nan
+[y12] ridge    R2oos +0.00193 hit 0.5029 DM p 0.3103448541118472
+[y12] xgboost  R2oos -0.00571 hit 0.5046 DM p 0.12147489616578744
