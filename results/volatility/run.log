@@ -1,0 +1,21 @@
+daily panel 2017-08-18..2027-01-01 · 21 features (11 news/macro/sentiment)
+[v1] har done in 1s
+[v1] har_ext done in 1s
+[v1] ridge done in 17s
+[v1] xgboost done in 23s
+[v1] gru done in 353s
+[v1] har      QLIKE 0.4145 ratio vs HAR 1.000 DM p nan
+[v1] har_ext  QLIKE 0.4113 ratio vs HAR 0.992 DM p 0.3852896472808598
+[v1] ridge    QLIKE 0.3682 ratio vs HAR 0.888 DM p 9.401872613779005e-10
+[v1] xgboost  QLIKE 0.3587 ratio vs HAR 0.865 DM p 6.735771625798748e-06
+[v1] gru      QLIKE 0.3637 ratio vs HAR 0.877 DM p 3.0179034462785026e-05
+[v7] har done in 1s
+[v7] har_ext done in 1s
+[v7] ridge done in 17s
+[v7] xgboost done in 13s
+[v7] gru done in 163s
+[v7] har      QLIKE 0.1978 ratio vs HAR 1.000 DM p nan
+[v7] har_ext  QLIKE 0.1962 ratio vs HAR 0.992 DM p 0.28060140232874753
+[v7] ridge    QLIKE 0.2029 ratio vs HAR 1.025 DM p 0.5926180311070233
+[v7] xgboost  QLIKE 0.2096 ratio vs HAR 1.060 DM p 0.2713164614058945
+[v7] gru      QLIKE 0.2070 ratio vs HAR 1.046 DM p 0.2990639393450556

@@ -1,0 +1,42 @@
+version 2 inputs: 75 of 75 sources ok
+/home/runner/work/crypto-concordance-board/crypto-concordance-board/research/v2.py:231: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  X["xvol_alt"] = A.mean(1).where(A.notna().sum(1) >= 5)
+/home/runner/work/crypto-concordance-board/crypto-concordance-board/research/v2.py:231: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  X["xvol_alt"] = A.mean(1).where(A.notna().sum(1) >= 5)
+volatility: 21 / 25 / 45 inputs in F0 / F1 / F2
+[v1] har done in 1s
+[v1] ridge done in 12s
+[v1] xgboost done in 22s
+[v1] ridge done in 14s
+[v1] xgboost done in 27s
+[v1] ridge done in 24s
+[v1] xgboost done in 42s
+[v1] F0-ridge     QLIKE 0.3926 = 0.883x HAR, p 0.0000
+[v1] F0-xgboost   QLIKE 0.3728 = 0.838x HAR, p 0.0000
+[v1] F1-ridge     QLIKE 0.3912 = 0.879x HAR, p 0.0000
+[v1] F1-xgboost   QLIKE 0.3671 = 0.825x HAR, p 0.0000
+[v1] F2-ridge     QLIKE 0.4029 = 0.906x HAR, p 0.0022
+[v1] F2-xgboost   QLIKE 0.3715 = 0.835x HAR, p 0.0000
+[volatility] F1 vs F0 (ridge)             DM 0.29 p 0.7746 Holm 1.0000
+[volatility] F2 vs F0 (ridge)             DM -1.50 p 0.1337 Holm 0.6683
+[volatility] F2 vs F1 (ridge)             DM -2.60 p 0.0092 Holm 0.0738
+[volatility] F1 vs F0 (xgboost)           DM 1.11 p 0.2684 Holm 1.0000
+[volatility] F2 vs F0 (xgboost)           DM 0.18 p 0.8541 Holm 1.0000
+[volatility] F2 vs F1 (xgboost)           DM -0.89 p 0.3734 Holm 1.0000
+[volatility] xgboost vs ridge (F0)        DM 1.79 p 0.0740 Holm 0.4437
+[volatility] xgboost vs ridge (F1)        DM 2.33 p 0.0199 Holm 0.1390
+[volatility] xgboost vs ridge (F2)        DM 3.03 p 0.0025 Holm 0.0223
+[v7] har done in 1s
+[v7] ridge done in 12s
+[v7] xgboost done in 12s
+[v7] ridge done in 14s
+[v7] xgboost done in 15s
+[v7] ridge done in 25s
+[v7] xgboost done in 23s
+[v7] F0-ridge     QLIKE 0.1807 = 0.955x HAR, p 0.4113
+[v7] F0-xgboost   QLIKE 0.1921 = 1.016x HAR, p 0.8322
+[v7] F1-ridge     QLIKE 0.1808 = 0.956x HAR, p 0.3859
+[v7] F1-xgboost   QLIKE 0.1876 = 0.991x HAR, p 0.8975
+[v7] F2-ridge     QLIKE 0.1847 = 0.976x HAR, p 0.6066
+[v7] F2-xgboost   QLIKE 0.1838 = 0.972x HAR, p 0.6805
+runtime 4.1 min
